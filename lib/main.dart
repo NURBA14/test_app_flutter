@@ -4,12 +4,11 @@ void main() {
   runApp(
     Center(
       child: Text(
-        "Hello flutter",
+        "Flutter",
         style: TextStyle(
-          color: Colors.blue,
-          backgroundColor: Colors.purple,
-          fontStyle: FontStyle.italic,
+          color: Colors.red,
           fontSize: 50,
+          fontWeight: FontWeight.bold,
         ),
         textDirection: TextDirection.ltr,
       ),
